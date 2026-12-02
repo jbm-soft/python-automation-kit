@@ -30,5 +30,13 @@
     "filename": "models.py",
     "summary": "Reusable Python module featuring `TradingMode` (`models.py`).",
     "published_at": "2026-11-30T19:17:45"
+  },
+  {
+    "id": "20260109-fixed-14-util-7f1856",
+    "dir_name": "20260109-fixed-14-util",
+    "language": "Python",
+    "filename": "_util.py",
+    "summary": "Reusable Python module featuring `is_path` (`_util.py`).",
+    "published_at": "2026-12-02T19:18:02"
   }
 ]
