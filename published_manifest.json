@@ -38,5 +38,13 @@
     "filename": "_util.py",
     "summary": "Reusable Python module featuring `is_path` (`_util.py`).",
     "published_at": "2026-12-02T19:18:02"
+  },
+  {
+    "id": "2026-03-utils-2aeb9a",
+    "dir_name": "2026-03-utils",
+    "language": "Python",
+    "filename": "utils.py",
+    "summary": "Reusable Python module featuring `dump_debug` (`utils.py`).",
+    "published_at": "2026-12-03T19:17:59"
   }
 ]
