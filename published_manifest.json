@@ -46,5 +46,13 @@
     "filename": "utils.py",
     "summary": "Reusable Python module featuring `dump_debug` (`utils.py`).",
     "published_at": "2026-12-03T19:17:59"
+  },
+  {
+    "id": "yesfile-yesfile-window-probe-f98b77",
+    "dir_name": "yesfile-yesfile-window-probe",
+    "language": "Python",
+    "filename": "yesfile_window_probe.py",
+    "summary": "yesfile_window_probe.py",
+    "published_at": "2026-12-05T09:17:24"
   }
 ]
