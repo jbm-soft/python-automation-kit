@@ -3,7 +3,7 @@
 Python automation, RPA, web scraping, Excel & batch workflow utilities.
 
 > 🌐 Website: [https://jbmsoft.co.kr](https://jbmsoft.co.kr)  
-> 📦 Published Modules: **7**
+> 📦 Published Modules: **8**
 
 ---
 
@@ -18,6 +18,7 @@ Python automation, RPA, web scraping, Excel & batch workflow utilities.
 | [_util.py](modules/20260109-fixed-14-util) | `Python` | Reusable Python module featuring `is_path` (`_util.py`). |
 | [utils.py](modules/2026-03-utils) | `Python` | Reusable Python module featuring `dump_debug` (`utils.py`). |
 | [yesfile_window_probe.py](modules/yesfile-yesfile-window-probe) | `Python` | yesfile_window_probe.py |
+| [utils.py](modules/2026-03-utils-b99438) | `Python` | Reusable Python module featuring `dump_page` (`utils.py`). |
 
 ---
 

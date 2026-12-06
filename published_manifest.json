@@ -54,5 +54,13 @@
     "filename": "yesfile_window_probe.py",
     "summary": "yesfile_window_probe.py",
     "published_at": "2026-12-05T09:17:24"
+  },
+  {
+    "id": "2026-03-utils-b99438",
+    "dir_name": "2026-03-utils-b99438",
+    "language": "Python",
+    "filename": "utils.py",
+    "summary": "Reusable Python module featuring `dump_page` (`utils.py`).",
+    "published_at": "2026-12-06T09:17:48"
   }
 ]
