@@ -62,5 +62,13 @@
     "filename": "utils.py",
     "summary": "Reusable Python module featuring `dump_page` (`utils.py`).",
     "published_at": "2026-12-06T09:17:48"
+  },
+  {
+    "id": "toss-kr-scalper-main-0be6b1",
+    "dir_name": "toss-kr-scalper-main",
+    "language": "Python",
+    "filename": "main.py",
+    "summary": "Reusable Python module featuring `lifespan` (`main.py`).",
+    "published_at": "2026-12-07T19:17:45"
   }
 ]
