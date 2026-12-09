@@ -3,7 +3,7 @@
 Python automation, RPA, web scraping, Excel & batch workflow utilities.
 
 > 🌐 Website: [https://jbmsoft.co.kr](https://jbmsoft.co.kr)  
-> 📦 Published Modules: **10**
+> 📦 Published Modules: **11**
 
 ---
 
@@ -21,6 +21,7 @@ Python automation, RPA, web scraping, Excel & batch workflow utilities.
 | [utils.py](modules/2026-03-utils-b99438) | `Python` | Reusable Python module featuring `dump_page` (`utils.py`). |
 | [main.py](modules/toss-kr-scalper-main) | `Python` | Reusable Python module featuring `lifespan` (`main.py`). |
 | [main.py](modules/business-tool-main) | `Python` | Reusable Python module featuring `api_create_project` (`main.py`). |
+| [file_saver.py](modules/260325-random-file-saver) | `Python` | Reusable Python module featuring `_unique_path` (`file_saver.py`). |
 
 ---
 
