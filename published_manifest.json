@@ -86,5 +86,13 @@
     "filename": "file_saver.py",
     "summary": "Reusable Python module featuring `_unique_path` (`file_saver.py`).",
     "published_at": "2026-12-09T19:17:49"
+  },
+  {
+    "id": "toss-kr-scalper-kr-ticks-937e2d",
+    "dir_name": "toss-kr-scalper-kr-ticks",
+    "language": "Python",
+    "filename": "kr_ticks.py",
+    "summary": "한국 표준시(KST)는 서머타임이 없어 고정 UTC+9 (Windows tzdata 미설치 환경에서도 안전)",
+    "published_at": "2026-12-10T19:17:49"
   }
 ]
