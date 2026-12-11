@@ -94,5 +94,13 @@
     "filename": "kr_ticks.py",
     "summary": "한국 표준시(KST)는 서머타임이 없어 고정 UTC+9 (Windows tzdata 미설치 환경에서도 안전)",
     "published_at": "2026-12-10T19:17:49"
+  },
+  {
+    "id": "2026-03-windialog-82d52c",
+    "dir_name": "2026-03-windialog",
+    "language": "Python",
+    "filename": "windialog.py",
+    "summary": "pywinauto is Windows-only. We import lazily to avoid errors on other OS.",
+    "published_at": "2026-12-11T19:17:11"
   }
 ]
