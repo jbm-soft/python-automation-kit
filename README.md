@@ -3,7 +3,7 @@
 Python automation, RPA, web scraping, Excel & batch workflow utilities.
 
 > 🌐 Website: [https://jbmsoft.co.kr](https://jbmsoft.co.kr)  
-> 📦 Published Modules: **13**
+> 📦 Published Modules: **14**
 
 ---
 
@@ -24,6 +24,7 @@ Python automation, RPA, web scraping, Excel & batch workflow utilities.
 | [file_saver.py](modules/260325-random-file-saver) | `Python` | Reusable Python module featuring `_unique_path` (`file_saver.py`). |
 | [kr_ticks.py](modules/toss-kr-scalper-kr-ticks) | `Python` | 한국 표준시(KST)는 서머타임이 없어 고정 UTC+9 (Windows tzdata 미설치 환경에서도 안전) |
 | [windialog.py](modules/2026-03-windialog) | `Python` | pywinauto is Windows-only. We import lazily to avoid errors on other OS. |
+| [_post_now.py](modules/onul-sejul-post-now) | `Python` | -*- coding: utf-8 -*- |
 
 ---
 

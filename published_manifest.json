@@ -102,5 +102,13 @@
     "filename": "windialog.py",
     "summary": "pywinauto is Windows-only. We import lazily to avoid errors on other OS.",
     "published_at": "2026-12-11T19:17:11"
+  },
+  {
+    "id": "onul-sejul-post-now-e0d6dd",
+    "dir_name": "onul-sejul-post-now",
+    "language": "Python",
+    "filename": "_post_now.py",
+    "summary": "-*- coding: utf-8 -*-",
+    "published_at": "2026-12-12T19:17:25"
   }
 ]
