@@ -3,7 +3,7 @@
 Python automation, RPA, web scraping, Excel & batch workflow utilities.
 
 > 🌐 Website: [https://jbmsoft.co.kr](https://jbmsoft.co.kr)  
-> 📦 Published Modules: **15**
+> 📦 Published Modules: **16**
 
 ---
 
@@ -26,6 +26,7 @@ Python automation, RPA, web scraping, Excel & batch workflow utilities.
 | [windialog.py](modules/2026-03-windialog) | `Python` | pywinauto is Windows-only. We import lazily to avoid errors on other OS. |
 | [_post_now.py](modules/onul-sejul-post-now) | `Python` | -*- coding: utf-8 -*- |
 | [_sched.py](modules/onul-sejul-sched) | `Python` | -*- coding: utf-8 -*- |
+| [publish_next.py](modules/food-blog-publish-next) | `Python` | -*- coding: utf-8 -*- |
 
 ---
 
