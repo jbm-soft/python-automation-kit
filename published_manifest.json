@@ -126,5 +126,13 @@
     "filename": "publish_next.py",
     "summary": "-*- coding: utf-8 -*-",
     "published_at": "2026-12-14T19:17:36"
+  },
+  {
+    "id": "game-macro-adb-controller-4fffb7",
+    "dir_name": "game-macro-adb-controller",
+    "language": "Python",
+    "filename": "adb_controller.py",
+    "summary": "Reusable Python module featuring `ADBController` (`adb_controller.py`).",
+    "published_at": "2026-12-15T19:17:41"
   }
 ]
