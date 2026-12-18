@@ -134,5 +134,13 @@
     "filename": "adb_controller.py",
     "summary": "Reusable Python module featuring `ADBController` (`adb_controller.py`).",
     "published_at": "2026-12-15T19:17:41"
+  },
+  {
+    "id": "260325-random-generate-icon-b932e8",
+    "dir_name": "260325-random-generate-icon",
+    "language": "Python",
+    "filename": "generate_icon.py",
+    "summary": "Pillow는 빌드/아이콘 생성 시에만 필요하도록 requirements에 포함했습니다.",
+    "published_at": "2026-12-18T19:17:14"
   }
 ]
