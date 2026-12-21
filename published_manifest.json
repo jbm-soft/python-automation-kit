@@ -142,5 +142,13 @@
     "filename": "generate_icon.py",
     "summary": "Pillow는 빌드/아이콘 생성 시에만 필요하도록 requirements에 포함했습니다.",
     "published_at": "2026-12-18T19:17:14"
+  },
+  {
+    "id": "food-blog-build-index-b500c0",
+    "dir_name": "food-blog-build-index",
+    "language": "Python",
+    "filename": "build_index.py",
+    "summary": "-*- coding: utf-8 -*-",
+    "published_at": "2026-12-21T09:17:58"
   }
 ]
