@@ -3,7 +3,7 @@
 Python automation, RPA, web scraping, Excel & batch workflow utilities.
 
 > 🌐 Website: [https://jbmsoft.co.kr](https://jbmsoft.co.kr)  
-> 📦 Published Modules: **19**
+> 📦 Published Modules: **20**
 
 ---
 
@@ -30,6 +30,7 @@ Python automation, RPA, web scraping, Excel & batch workflow utilities.
 | [adb_controller.py](modules/game-macro-adb-controller) | `Python` | Reusable Python module featuring `ADBController` (`adb_controller.py`). |
 | [generate_icon.py](modules/260325-random-generate-icon) | `Python` | Pillow는 빌드/아이콘 생성 시에만 필요하도록 requirements에 포함했습니다. |
 | [build_index.py](modules/food-blog-build-index) | `Python` | -*- coding: utf-8 -*- |
+| [models.py](modules/business-tool-models) | `Python` | Reusable Python module featuring `Scene` (`models.py`). |
 
 ---
 
