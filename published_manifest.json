@@ -158,5 +158,13 @@
     "filename": "models.py",
     "summary": "Reusable Python module featuring `Scene` (`models.py`).",
     "published_at": "2026-12-22T19:17:58"
+  },
+  {
+    "id": "2026-03-widgets-17b939",
+    "dir_name": "2026-03-widgets",
+    "language": "Python",
+    "filename": "widgets.py",
+    "summary": "Reusable Python module featuring `apply_drop_shadow` (`widgets.py`).",
+    "published_at": "2026-12-23T19:17:58"
   }
 ]
