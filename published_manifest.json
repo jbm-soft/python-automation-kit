@@ -166,5 +166,13 @@
     "filename": "widgets.py",
     "summary": "Reusable Python module featuring `apply_drop_shadow` (`widgets.py`).",
     "published_at": "2026-12-23T19:17:58"
+  },
+  {
+    "id": "jbmsoft-homepage-generate-tools-catalog-3402d3",
+    "dir_name": "jbmsoft-homepage-generate-tools-catalog",
+    "language": "Python",
+    "filename": "generate_tools_catalog.py",
+    "summary": "-*- coding: utf-8 -*-",
+    "published_at": "2026-12-24T19:17:56"
   }
 ]
