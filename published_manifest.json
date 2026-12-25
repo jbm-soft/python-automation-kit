@@ -174,5 +174,13 @@
     "filename": "generate_tools_catalog.py",
     "summary": "-*- coding: utf-8 -*-",
     "published_at": "2026-12-24T19:17:56"
+  },
+  {
+    "id": "jbmsoft-security-scratch-replace-e0d3b8",
+    "dir_name": "jbmsoft-security-scratch-replace",
+    "language": "Python",
+    "filename": "scratch_replace.py",
+    "summary": "Reusable Python module featuring `replace_emojis` (`scratch_replace.py`).",
+    "published_at": "2026-12-25T19:17:58"
   }
 ]
