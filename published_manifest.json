@@ -182,5 +182,13 @@
     "filename": "scratch_replace.py",
     "summary": "Reusable Python module featuring `replace_emojis` (`scratch_replace.py`).",
     "published_at": "2026-12-25T19:17:58"
+  },
+  {
+    "id": "glt-signage-quote-clean-legacy-demo-688bf0",
+    "dir_name": "glt-signage-quote-clean-legacy-demo",
+    "language": "Python",
+    "filename": "clean-legacy-demo.py",
+    "summary": "Reusable Python utility module (`clean-legacy-demo.py`).",
+    "published_at": "2026-12-27T09:17:32"
   }
 ]
