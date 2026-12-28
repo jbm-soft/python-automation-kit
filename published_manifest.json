@@ -190,5 +190,13 @@
     "filename": "clean-legacy-demo.py",
     "summary": "Reusable Python utility module (`clean-legacy-demo.py`).",
     "published_at": "2026-12-27T09:17:32"
+  },
+  {
+    "id": "game-macro-vision-detector-09c589",
+    "dir_name": "game-macro-vision-detector",
+    "language": "Python",
+    "filename": "vision_detector.py",
+    "summary": "Calibrated HSV color ranges for screw & box recognition",
+    "published_at": "2026-12-28T09:17:31"
   }
 ]

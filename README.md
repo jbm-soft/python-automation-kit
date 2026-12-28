@@ -3,7 +3,7 @@
 Python automation, RPA, web scraping, Excel & batch workflow utilities.
 
 > 🌐 Website: [https://jbmsoft.co.kr](https://jbmsoft.co.kr)  
-> 📦 Published Modules: **24**
+> 📦 Published Modules: **25**
 
 ---
 
@@ -35,6 +35,7 @@ Python automation, RPA, web scraping, Excel & batch workflow utilities.
 | [generate_tools_catalog.py](modules/jbmsoft-homepage-generate-tools-catalog) | `Python` | -*- coding: utf-8 -*- |
 | [scratch_replace.py](modules/jbmsoft-security-scratch-replace) | `Python` | Reusable Python module featuring `replace_emojis` (`scratch_replace.py`). |
 | [clean-legacy-demo.py](modules/glt-signage-quote-clean-legacy-demo) | `Python` | Reusable Python utility module (`clean-legacy-demo.py`). |
+| [vision_detector.py](modules/game-macro-vision-detector) | `Python` | Calibrated HSV color ranges for screw & box recognition |
 
 ---
 
