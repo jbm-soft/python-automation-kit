@@ -3,7 +3,7 @@
 Python automation, RPA, web scraping, Excel & batch workflow utilities.
 
 > 🌐 Website: [https://jbmsoft.co.kr](https://jbmsoft.co.kr)  
-> 📦 Published Modules: **25**
+> 📦 Published Modules: **26**
 
 ---
 
@@ -36,6 +36,7 @@ Python automation, RPA, web scraping, Excel & batch workflow utilities.
 | [scratch_replace.py](modules/jbmsoft-security-scratch-replace) | `Python` | Reusable Python module featuring `replace_emojis` (`scratch_replace.py`). |
 | [clean-legacy-demo.py](modules/glt-signage-quote-clean-legacy-demo) | `Python` | Reusable Python utility module (`clean-legacy-demo.py`). |
 | [vision_detector.py](modules/game-macro-vision-detector) | `Python` | Calibrated HSV color ranges for screw & box recognition |
+| [browser_utils.py](modules/auto-blog-browser-utils) | `Python` | 헤드리스는 네이버 로그인 세션이 풀린다. 게임 화면을 가리지 않으려면 창을 화면 밖에 둔다. |
 
 ---
 

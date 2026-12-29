@@ -198,5 +198,13 @@
     "filename": "vision_detector.py",
     "summary": "Calibrated HSV color ranges for screw & box recognition",
     "published_at": "2026-12-28T09:17:31"
+  },
+  {
+    "id": "auto-blog-browser-utils-81df98",
+    "dir_name": "auto-blog-browser-utils",
+    "language": "Python",
+    "filename": "browser_utils.py",
+    "summary": "헤드리스는 네이버 로그인 세션이 풀린다. 게임 화면을 가리지 않으려면 창을 화면 밖에 둔다.",
+    "published_at": "2026-12-29T19:17:32"
   }
 ]
