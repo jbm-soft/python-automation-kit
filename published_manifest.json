@@ -206,5 +206,13 @@
     "filename": "browser_utils.py",
     "summary": "헤드리스는 네이버 로그인 세션이 풀린다. 게임 화면을 가리지 않으려면 창을 화면 밖에 둔다.",
     "published_at": "2026-12-29T19:17:32"
+  },
+  {
+    "id": "1005-idle-senchakjun-gen-plants-36e460",
+    "dir_name": "1005-idle-senchakjun-gen-plants",
+    "language": "Python",
+    "filename": "gen_plants.py",
+    "summary": "-*- coding: utf-8 -*-",
+    "published_at": "2026-12-30T19:17:31"
   }
 ]
