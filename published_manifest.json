@@ -214,5 +214,13 @@
     "filename": "gen_plants.py",
     "summary": "-*- coding: utf-8 -*-",
     "published_at": "2026-12-30T19:17:31"
+  },
+  {
+    "id": "game-macro-gui-app-222885",
+    "dir_name": "game-macro-gui-app",
+    "language": "Python",
+    "filename": "gui_app.py",
+    "summary": "Reusable Python module featuring `Communicate` (`gui_app.py`).",
+    "published_at": "2027-01-02T09:17:55"
   }
 ]
